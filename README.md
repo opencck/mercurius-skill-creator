@@ -5,7 +5,7 @@
 A built-in skill of [Mercurius](https://github.com/opencck/mercurius): how the agent creates and improves its own
 skills. It captures the intent from the conversation, asks only what is missing, writes a short SKILL.md with files
 for details, checks the draft on 2–3 real requests with and without the skill through `delegate_task`, tunes the
-description so the skill triggers where it should, and saves it with `skill_save` into the participant's or the project's folder.
+description so the skill triggers where it should, and saves it with `skill_save` into the member's or the project's folder.
 
 The skill text is in Russian, the default language of the agent.
 
@@ -21,7 +21,7 @@ The skill text is in Russian, the default language of the agent.
 ## Use
 
 Mercurius loads it as a submodule in `skills/skill-creator`; built-in skills are read at the start and available
-everywhere; a changed copy in a folder of the participant or the project wins by its name.
+everywhere; a changed copy in a folder of the member or the project wins by its name.
 
 ```sh
 git submodule update --init --depth 1 skills/skill-creator
